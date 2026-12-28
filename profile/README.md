@@ -21,6 +21,8 @@ JavaScript and TypeScript
 npm install corent-sdk
 ```
 
+Source code and guide: [corent-js](https://github.com/corent-inc/corent-js)
+
 AI assistants: add this address as a connector and sign in.
 
 ```
