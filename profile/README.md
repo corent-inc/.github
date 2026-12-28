@@ -21,8 +21,6 @@ JavaScript and TypeScript
 npm install corent-sdk
 ```
 
-Source code and guide: [corent-js](https://github.com/corent-inc/corent-js)
-
 AI assistants: add this address as a connector and sign in.
 
 ```
@@ -36,6 +34,17 @@ client = Corent("co_live_...")  # your key from corent.tech
 image = client.images.generate("a lighthouse at dusk", max_cost_cents=20)
 print(image.url, image.cost_cents)
 ```
+
+## Projects
+
+| | |
+|---|---|
+| [corent-js](https://github.com/corent-inc/corent-js) | The JavaScript and TypeScript SDK |
+| [corent-python](https://github.com/corent-inc/corent-python) | The Python SDK |
+| [corent-mcp](https://github.com/corent-inc/corent-mcp) | The connector for Claude, ChatGPT, Cursor and Codex |
+| [corent-examples](https://github.com/corent-inc/corent-examples) | Small programs to copy and run |
+| [skills](https://github.com/corent-inc/skills) | Skills that teach coding agents to use Corent |
+| [docs](https://github.com/corent-inc/docs) | The guides and the OpenAPI file |
 
 ## Links
 
